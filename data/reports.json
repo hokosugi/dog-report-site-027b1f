@@ -70,6 +70,28 @@
     }
   },
   {
+    "id": "1795835388259-5349",
+    "date": "2026-11-27",
+    "time": null,
+    "type": "play_other",
+    "recorder": "母",
+    "summary": "謎の『女の子宣言』で家族ポカーン事件(笑)",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "紺色のビーズクッションの上で見事に仰向けゴロンし、お腹全開でこちらをジト目で見つめるふうちゃん。『女の子になりました』発言の真相は闇の中だけど、とりあえず可愛さは有罪レベルでしたw"
+    },
+    "note": "内容が不明瞭でした。性別の話なのか何かの記念日発言なのか判断がつかず、最善推測でplay_otherに分類しました。写真は添付されたくつろぎショットを参考にしています。",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=14hraL-CoxjsvLMrnMT1PzqM938hzvu1F&sz=w2000",
+      "link": "https://drive.google.com/file/d/14hraL-CoxjsvLMrnMT1PzqM938hzvu1F/view"
+    }
+  },
+  {
     "id": "1795557808935-5297",
     "date": "2026-11-25",
     "time": "07:10",

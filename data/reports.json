@@ -1,5 +1,94 @@
 [
   {
+    "id": "1796730785947-6543",
+    "date": "2026-12-09",
+    "time": "07:36",
+    "type": "play_other",
+    "recorder": "母",
+    "summary": "クッション王座でEテレ鑑賞、ふうちゃん優雅すぎw",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "クッションで角度調整された特等席に寝そべり、Eテレを熱心に見つめるふうちゃんの姿が目撃されました（笑）まるでVIP待遇w"
+    },
+    "note": "角度までこだわってセッティングされた特等席でくつろぎながらテレビ鑑賞中（笑）",
+    "media": {
+      "type": "video",
+      "file": null,
+      "link": "https://fuchan-video.masashi-japan-4fc.workers.dev/videos/1796730785947-6543?token=Fu-chan_2026-7-11&media=video"
+    }
+  },
+  {
+    "id": "1796730526764-1169",
+    "date": "2026-12-08",
+    "time": "20:49",
+    "type": "play_other",
+    "recorder": "父",
+    "summary": "毛布に包まりもう寝る準備万端な顔（笑）",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "もふもふの毛布に前足を乗せてくつろぎながら、寝る準備をしている様子。カメラ目線が可愛いw"
+    },
+    "note": "毛布にうずもれてまったり、眠そうな表情でこちらをチラ見w",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=1tQ_IsgmAaNlEaI2uFIJFXOa3h5pJqB0Z&sz=w2000",
+      "link": "https://drive.google.com/file/d/1tQ_IsgmAaNlEaI2uFIJFXOa3h5pJqB0Z/view"
+    }
+  },
+  {
+    "id": "1796711702885-2222",
+    "date": "2026-12-08",
+    "time": "17:40",
+    "type": "behavior",
+    "recorder": "母",
+    "summary": "おむつ装着でまさかの大人しさ発揮（笑）",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": {
+      "behavior_type": "その他",
+      "trigger": "おむつを着用したこと"
+    },
+    "play_other": null,
+    "note": "おむつをつけると性格が変わるレベルで静かに",
+    "media": {
+      "type": "video",
+      "file": null,
+      "link": "https://fuchan-video.masashi-japan-4fc.workers.dev/videos/1796711702885-2222?token=Fu-chan_2026-7-11&media=video"
+    }
+  },
+  {
+    "id": "1796711671389-9413",
+    "date": "2026-12-08",
+    "time": "15:34",
+    "type": "play_other",
+    "recorder": "母",
+    "summary": "ふうちゃん、爆睡タイムで夢の中w",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "気持ちよさそうに寝ている様子（笑）"
+    },
+    "note": "気持ちよさそうに寝ていた",
+    "media": {
+      "type": "video",
+      "file": null,
+      "link": "https://fuchan-video.masashi-japan-4fc.workers.dev/videos/1796711671389-9413?token=Fu-chan_2026-7-11&media=video"
+    }
+  },
+  {
     "id": "1796436801921-4313",
     "date": "2026-12-06",
     "time": "06:36",

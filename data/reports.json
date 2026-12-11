@@ -1,5 +1,69 @@
 [
   {
+    "id": "1796956100059-7147",
+    "date": "2026-12-11",
+    "time": "11:28",
+    "type": "play_other",
+    "recorder": "父",
+    "summary": "泰希から謎の『売れション無し』報告w",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "「泰希には売れションは無し」という発言のみで詳細不明。おしっこ関連の可能性もあるが断定できず推測で記録。"
+    },
+    "note": "内容が不明瞭でした",
+    "media": {
+      "type": "video",
+      "file": null,
+      "link": "https://fuchan-video.masashi-japan-4fc.workers.dev/videos/1796956100059-7147?token=Fu-chan_2026-7-11&media=video"
+    }
+  },
+  {
+    "id": "1796946801238-7828",
+    "date": "2026-12-11",
+    "time": "11:26",
+    "type": "elimination",
+    "recorder": "父",
+    "summary": "嬉しさ爆発！れションは無しでセーフw",
+    "meal": null,
+    "elimination": {
+      "kind": "おしっこ",
+      "stool_condition": "正常",
+      "count": null
+    },
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": null,
+    "note": "嬉ション（嬉しさでのおしっこ）はなかった模様",
+    "media": null
+  },
+  {
+    "id": "1796946749534-2664",
+    "date": "2026-12-11",
+    "time": "08:53",
+    "type": "play_other",
+    "recorder": "父",
+    "summary": "車でお出かけ、ハーネス姿で待機中w",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "夜の車内でハーネスを着けてちょこんと座り、どこかにお出かけする様子（笑）窓の外は暗くてどこに連れて行かれるのかわからず不思議そうな顔をしているw"
+    },
+    "note": "音声内容が不明瞭でした。写真は車内でハーネスを着けて座っている様子でした",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=1ZnoaJgnWESblVcUB-zNhkPXjXBjxvnXC&sz=w2000",
+      "link": "https://drive.google.com/file/d/1ZnoaJgnWESblVcUB-zNhkPXjXBjxvnXC/view"
+    }
+  },
+  {
     "id": "1796730785947-6543",
     "date": "2026-12-09",
     "time": "07:36",

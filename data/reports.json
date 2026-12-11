@@ -1,5 +1,27 @@
 [
   {
+    "id": "1796977384061-5005",
+    "date": "2026-12-11",
+    "time": "17:23",
+    "type": "play_other",
+    "recorder": "母",
+    "summary": "初めてのお泊まり、ホテルで緊張気味w",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "初めてのお泊まりで、ホテルの部屋にてスーツケースのそばできちんとお座りしている愛犬。新しい環境にちょっと緊張気味な表情がたまらない(笑)"
+    },
+    "note": "スーツケースの横でちょこんと座って様子を伺っている姿が可愛い(笑)緊張してるのかじっとしていました",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=1mN0zmTPy-c9FLbCFU-uKY7RUlDY2ktdg&sz=w2000",
+      "link": "https://drive.google.com/file/d/1mN0zmTPy-c9FLbCFU-uKY7RUlDY2ktdg/view"
+    }
+  },
+  {
     "id": "1796956100059-7147",
     "date": "2026-12-11",
     "time": "11:28",

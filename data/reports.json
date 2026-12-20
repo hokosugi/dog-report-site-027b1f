@@ -1,5 +1,49 @@
 [
   {
+    "id": "1797756475938-4760",
+    "date": "2026-12-21",
+    "time": null,
+    "type": "play_other",
+    "recorder": "母",
+    "summary": "ふうちゃん、明日からここで食事宣言(笑)",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "ふうちゃんが椅子の上の座布団に陣取り、「明日からここでご飯を食べます」と宣言。すっかりお気に入りの場所になった様子で、尻尾もフサフサとはみ出していて可愛さ満点w"
+    },
+    "note": "椅子の上のクッションを定位置に認定したようですw 明日からここがふうちゃんの特等席ご飯スポットになる模様（笑）",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=1j7dXdqo4iTAet8hgd49qHm_fp6gSQwpL&sz=w2000",
+      "link": "https://drive.google.com/file/d/1j7dXdqo4iTAet8hgd49qHm_fp6gSQwpL/view"
+    }
+  },
+  {
+    "id": "1797756403207-8004",
+    "date": "2026-12-20",
+    "time": "17:47",
+    "type": "play_other",
+    "recorder": "母",
+    "summary": "ふうちゃんが特等席を独り占めで占拠（笑）",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "ふうちゃんが「ここは私の特等席」と言わんばかりにお気に入りの場所に陣取っていた模様w"
+    },
+    "note": "内容が不明瞭でしたが、お気に入りの場所でくつろいでいる様子と推測",
+    "media": {
+      "type": "video",
+      "file": null,
+      "link": "https://fuchan-video.masashi-japan-4fc.workers.dev/videos/1797756403207-8004?token=Fu-chan_2026-7-11&media=video"
+    }
+  },
+  {
     "id": "1797740388974-7663",
     "date": "2026-12-20",
     "time": "13:20",

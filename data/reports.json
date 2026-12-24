@@ -1,5 +1,49 @@
 [
   {
+    "id": "1798097035290-5938",
+    "date": "2026-12-24",
+    "time": "21:31",
+    "type": "play_other",
+    "recorder": "ゆきこ",
+    "summary": "ふうちゃん初クリスマス、抱っこで記念撮影w",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "クリスマスツリーの飾られた部屋で、ふうちゃんが抱っこされて記念撮影されている一枚。初めてのクリスマスを家族と一緒に過ごしました（笑）"
+    },
+    "note": "小さなクリスマスツリーの前で抱っこされてご満悦の様子（笑）もこもこの衣装に包まれて茹だっているのか目が若干うるうるでしたw",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=1kejSG_4MBXIAlvfra4mXwxobUJYo0rKT&sz=w2000",
+      "link": "https://drive.google.com/file/d/1kejSG_4MBXIAlvfra4mXwxobUJYo0rKT/view"
+    }
+  },
+  {
+    "id": "1798027755204-7114",
+    "date": "2026-12-24",
+    "time": "16:16",
+    "type": "play_other",
+    "recorder": "父",
+    "summary": "ふうちゃん、クリスマスモードに参戦（笑）",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "クリスマスモードとのことだが具体的な内容は不明w サンタ服でも着たのか？（笑）"
+    },
+    "note": "詳細不明だが気分はクリスマス一色w",
+    "media": {
+      "type": "video",
+      "file": null,
+      "link": "https://fuchan-video.masashi-japan-4fc.workers.dev/videos/1798027755204-7114?token=Fu-chan_2026-7-11&media=video"
+    }
+  },
+  {
     "id": "1798019246336-9004",
     "date": "2026-12-23",
     "time": "18:47",

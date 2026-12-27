@@ -1,5 +1,50 @@
 [
   {
+    "id": "1798369666705-9341",
+    "date": "2026-12-27",
+    "time": "20:08",
+    "type": "behavior",
+    "recorder": "ゆきこ",
+    "summary": "おばあちゃん家から帰宅拒否、粘る粘る（笑）",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": {
+      "behavior_type": "その他",
+      "trigger": "おばあちゃんの家で遊んでもらって離れたくない様子"
+    },
+    "play_other": null,
+    "note": "おばあちゃんにおやつでも貰ったのか、リード引っ張られても動かず頑固モードw",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=12bM8VIIyX3foguYfQ2rv8JTwA8xbDh5c&sz=w2000",
+      "link": "https://drive.google.com/file/d/12bM8VIIyX3foguYfQ2rv8JTwA8xbDh5c/view"
+    }
+  },
+  {
+    "id": "1798369613370-8122",
+    "date": "2026-12-27",
+    "time": "20:07",
+    "type": "play_other",
+    "recorder": "ゆきこ",
+    "summary": "赤いリードで室内お散歩ごっこ中（笑）",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "赤いリードをつけたふうちゃんが室内で人と対面しているシーン。玄関先での散歩前の一コマと思われるが、詳細は不明瞭でした。"
+    },
+    "note": "家の中でおじいちゃんとふうちゃんがリード遊び、散歩前の準備かな？w",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=1tC604AKjyF-ZQJA1Db2Mq3GFIL0Urjsl&sz=w2000",
+      "link": "https://drive.google.com/file/d/1tC604AKjyF-ZQJA1Db2Mq3GFIL0Urjsl/view"
+    }
+  },
+  {
     "id": "1798340473466-9605",
     "date": "2026-12-27",
     "time": "12:33",

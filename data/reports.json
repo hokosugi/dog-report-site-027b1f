@@ -1,5 +1,78 @@
 [
   {
+    "id": "1798340473466-9605",
+    "date": "2026-12-27",
+    "time": "12:33",
+    "type": "meal",
+    "recorder": "ゆきこ",
+    "summary": "ふうちゃんお芋ゲットでお座り営業開始（笑）",
+    "meal": {
+      "food_name": "お芋",
+      "amount_g": null,
+      "snack": true,
+      "appetite": "完食"
+    },
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": null,
+    "note": "お芋をもらってからおかわり狙いでお座りを連発していた様子w",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=1UDwRJUQtyerq1qPUg5JYgOIuZSyB8Ylt&sz=w2000",
+      "link": "https://drive.google.com/file/d/1UDwRJUQtyerq1qPUg5JYgOIuZSyB8Ylt/view"
+    }
+  },
+  {
+    "id": "1798336936378-9500",
+    "date": "2026-12-27",
+    "time": "12:00",
+    "type": "play_other",
+    "recorder": "ゆきこ",
+    "summary": "ふうちゃん起床、ぬいぐるみに顎乗せご満悦w",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "起床後、ベッドの中でぬいぐるみに顎を乗せてご機嫌な様子。可愛いので思わず激写（笑）"
+    },
+    "note": "お気に入りのぬいぐるみに顎を乗せてくつろぐふうちゃん、最高の寝起き顔でした（笑）",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=15fJ-I2yL11feFWcdT3SjjtehW1Recj7x&sz=w2000",
+      "link": "https://drive.google.com/file/d/15fJ-I2yL11feFWcdT3SjjtehW1Recj7x/view"
+    }
+  },
+  {
+    "id": "1798293675788-8139",
+    "date": "2026-12-27",
+    "time": "10:19",
+    "type": "walk",
+    "recorder": "ゆきこ",
+    "summary": "散策で疲労困憊、ソファでふてねw",
+    "meal": null,
+    "elimination": null,
+    "walk": {
+      "duration_min": null,
+      "distance_km": null,
+      "place": "",
+      "condition": "疲れ気味",
+      "weather": null
+    },
+    "health": null,
+    "behavior": null,
+    "play_other": null,
+    "note": "散策後ぬいぐるみに埋もれてぐったり、満足げな顔でこちらを見つめていました（笑）",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=1wym4fwJp9sSYJg-CouxZDvJ-YI7UfNoQ&sz=w2000",
+      "link": "https://drive.google.com/file/d/1wym4fwJp9sSYJg-CouxZDvJ-YI7UfNoQ/view"
+    }
+  },
+  {
     "id": "1798097035290-5938",
     "date": "2026-12-24",
     "time": "21:31",

@@ -1,5 +1,72 @@
 [
   {
+    "id": "1798454988377-5026",
+    "date": "2026-12-28",
+    "time": "21:06",
+    "type": "play_other",
+    "recorder": "父",
+    "summary": "プレゼントの蝶ネクタイで紳士犬デビューw",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "家族からプレゼントされた紫色の蝶ネクタイ型アクセサリーを首につけてもらい、ちょっと誇らしげな後ろ姿を撮影。"
+    },
+    "note": "家族から紫の蝶ネクタイ風アクセサリーをプレゼントされて首元に装着。おめかしして急に上品な佇まいに（笑）",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=11wRGFFTnTUxXH-ClQVlraiv-nXg9m_9w&sz=w2000",
+      "link": "https://drive.google.com/file/d/11wRGFFTnTUxXH-ClQVlraiv-nXg9m_9w/view"
+    }
+  },
+  {
+    "id": "1798442472324-8548",
+    "date": "2026-12-28",
+    "time": "16:21",
+    "type": "behavior",
+    "recorder": "ゆきこ",
+    "summary": "パパ帰宅に大興奮、顔面アタック炸裂（笑）",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": {
+      "behavior_type": "その他",
+      "trigger": "パパのお迎え（帰宅）に喜んで飛びつき顔を舐めまくった"
+    },
+    "play_other": null,
+    "note": "玄関でパパに抱っこされて大喜び、顔をペロペロしてご満悦の様子w",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=1rSFfXjgETpTpskSmnfr-xlcn0P3CYtyV&sz=w2000",
+      "link": "https://drive.google.com/file/d/1rSFfXjgETpTpskSmnfr-xlcn0P3CYtyV/view"
+    }
+  },
+  {
+    "id": "1798441117945-7354",
+    "date": "2026-12-28",
+    "time": "15:58",
+    "type": "play_other",
+    "recorder": "ゆきこ",
+    "summary": "ふうちゃん毛布から起床、まだ眠そう(笑)",
+    "meal": null,
+    "elimination": null,
+    "walk": null,
+    "health": null,
+    "behavior": null,
+    "play_other": {
+      "description": "肉球柄の毛布にくるまって寝ていたふうちゃんが起きて顔を出した様子。前足をにゅっと伸ばしてまだまだ眠たげな表情w"
+    },
+    "note": "毛布にくるまって伸びをしながらお目覚め。肉球くっきりの毛布から顔だけ出してモソモソしてましたw",
+    "media": {
+      "type": "image",
+      "file": "https://drive.google.com/thumbnail?id=19uiP63s0ARrnBpnp3Q-Ou5p4pQhogSEU&sz=w2000",
+      "link": "https://drive.google.com/file/d/19uiP63s0ARrnBpnp3Q-Ou5p4pQhogSEU/view"
+    }
+  },
+  {
     "id": "1798415115676-4792",
     "date": "2026-12-28",
     "time": "08:47",
